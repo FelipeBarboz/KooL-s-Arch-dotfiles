@@ -1,0 +1,3 @@
+foreground = "{{foreground}}"
+background = "{{background}}"
+accent = "{{color4}}"

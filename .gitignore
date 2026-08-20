@@ -1,0 +1,5 @@
+# secrets e cache
+**/.cache
+**/*.log
+**/secrets
+hypr/hyprland.conf.bak

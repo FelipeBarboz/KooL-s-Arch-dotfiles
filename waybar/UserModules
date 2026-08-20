@@ -1,0 +1,12 @@
+//* ---- 💫 https://github.com/JaKooLit 💫 ---- *//
+/* Waybar Modules Extras */
+
+
+{
+"custom/ycal": {
+    "exec": "/usr/share/waybar-ycal/bar.py",
+    "on-click": "/usr/share/waybar-ycal/toggle.sh",
+    "interval": 60,
+    "return-type": "json"
+},
+}
